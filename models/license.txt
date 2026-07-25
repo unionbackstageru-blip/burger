@@ -1,0 +1,11 @@
+Model Information:
+* title:	Вкусно и точка. Food pack
+* source:	https://sketchfab.com/3d-models/food-pack-3650c7e8d4464944af39236bf075ba98
+* author:	bemute (https://sketchfab.com/bemute)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Вкусно и точка. Food pack" (https://sketchfab.com/3d-models/food-pack-3650c7e8d4464944af39236bf075ba98) by bemute (https://sketchfab.com/bemute) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
